@@ -25,7 +25,7 @@ func Init(w http.ResponseWriter, r *http.Request) {
 
 	botToken := os.Getenv("discord_bot_token")
 
-	commandOptions := `{"name": "prompt", "description": "Prompt ItalyGPT", "options": [{"name":"message","description":"The message you would like ItalyGPT to process","type":3,"required":true}]`
+	commandOptions := `{"name": "prompt", "description": "Prompt ItalyGPT", "options": [{"name":"message","description":"The message you would like ItalyGPT to process","type":3,"required":true}]}`
 
 	req, err := http.NewRequest(http.MethodPost, registerCommand, strings.NewReader(commandOptions))
 	if err != nil {
